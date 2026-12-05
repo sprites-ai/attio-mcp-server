@@ -3,7 +3,7 @@
   "name": "ai.sprites/attio",
   "title": "Attio by Sprites",
   "description": "Attio for marketing agents: people, companies and deals beside ad spend. Read-only.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "websiteUrl": "https://www.sprites.ai/mcp/attio",
   "repository": {
     "url": "https://github.com/sprites-ai/attio-mcp-server",
@@ -22,6 +22,17 @@
     {
       "type": "streamable-http",
       "url": "https://mcp.sprites.ai/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/sprites-ai/attio-mcp-server/releases/download/v1.1.0/attio-mcp-server-1.1.0.mcpb",
+      "version": "1.1.0",
+      "fileSha256": "9174d0257af3c2554297a5e1d3a81f487fdf5083877805295d25e3a335250062",
+      "transport": {
+        "type": "stdio"
+      }
     }
   ]
 }

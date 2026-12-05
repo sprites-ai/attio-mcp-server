@@ -1,0 +1,31 @@
+{
+  "name": "attio-mcp-server",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Attio for marketing agents: people, companies and deals beside ad spend. Read-only.",
+  "homepage": "https://www.sprites.ai/mcp/attio",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sprites-ai/attio-mcp-server.git"
+  },
+  "license": "MIT",
+  "author": "Sprites (https://www.sprites.ai)",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "sprites"
+  ],
+  "bin": {
+    "attio-mcp-server": "bin/server.js"
+  },
+  "files": [
+    "bin"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "mcp-remote": "0.16.7"
+  }
+}
